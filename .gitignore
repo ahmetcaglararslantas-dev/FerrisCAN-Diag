@@ -1,0 +1,14 @@
+# Rust derleme çıktıları
+target/
+**/*.rs.bk
+
+# Python sanal ortam ve önbellek
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# IDE ve sistem dosyaları
+.vscode/
+.DS_Store
+Thumbs.db

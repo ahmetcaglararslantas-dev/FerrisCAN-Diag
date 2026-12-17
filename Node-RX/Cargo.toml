@@ -1,0 +1,17 @@
+[package]
+name = "node-rx"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+cortex-m = { version = "0.7", features = ["critical-section-single-core"] }
+cortex-m-rt = "0.7"
+panic-halt = "0.2"
+nb = "1"
+bxcan = "0.7"
+rtt-target = "0.5"
+stm32f1xx-hal = { version = "0.10.0", features = ["stm32f103", "medium", "rt"] }
+
+[profile.release]
+debug = true
+opt-level = "s"
